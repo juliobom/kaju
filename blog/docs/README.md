@@ -5,7 +5,7 @@
     esse projeto pessoal tera como principio, ser minha biblioteca de conhecimentos, onde todo site será estruturado, montado e construido com tudo que tem de melhor nos meus conhecimentos adquiridos, o site funcionará com um portifolio pessoal, e minha meta e descobrir até onde consigo chegar com as tecnologias quem estao presentes hoje no mercado. hoje o projeto comecará de forma simples, apenas com HTML, Javascript, e para estilizar: CSS & Tailwinds CSS.
 
     futuramente implementarei:
-    -   Next.js
+    ```  Next.js ```
     -   React.js
     -   Autenticacao
     -   APIrest
