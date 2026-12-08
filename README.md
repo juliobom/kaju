@@ -1,4 +1,4 @@
-    MY Blog.
+    MY Blog
 
     Welcome to my first medium project.
 

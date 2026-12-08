@@ -24,9 +24,9 @@ pag.innerHTML = `
 <section class="flex flex-row align-items  justify-between h-screen gap-5 p-5 mb-2 rounded-sm">
 
   <div class="flex flex-col items-start gap-5 max-w-1/2">
-    <h1 class="bungee-regular text-left text-white/90"><span class="hover:text-[#356DA8] cursor-pointer duration-200">Hello //</span> <br> <span class="text-[#356DA8] ml-17">World.</span></h1>
-    <h1 class="tech-mono text-white/85" >I'm Julio Bom a Full-Stack Developer</h1>
-    <p class="tech-mono text-white/85 text-justify"><span class="ml-8"></span>I am a passionate and dedicated developer with a strong foundation in both frontend and backend technologies.</p>
+    <h1 class="bungee-regular text-left text-gray/90"><span class="hover:text-[#356DA8] cursor-pointer duration-200">Hello //</span> <br> <span class="text-[#356DA8] ml-17">World.</span></h1>
+    <h1 class="tech-mono text-brown/85" >I'm Julio Bom a Full-Stack Developer</h1>
+    <p class="tech-mono text-brown/85 text-justify"><span class="ml-8"></span>I am a passionate and dedicated developer with a strong foundation in both frontend and backend technologies.</p>
   </div>
 
 
